@@ -2,9 +2,9 @@
 
 Founder & CTO · Tashkent, Uzbekistan
 
-I build software that businesses run on every day: management systems, point of sale, inventory,
-payroll, online stores and the mobile apps around them, from the database to the phone in an
-employee's hand.
+I build business software without writing the code myself. I decide what the product must do,
+set the rules it may never break, and check every release; AI agents write, review and test the
+code. One person, a team of agents, real systems that real companies run on every day.
 
 ### Now
 
@@ -13,12 +13,12 @@ employee's hand.
   **[Ilmlify](https://ilmlify.uz)**, a management system for learning centres.
 - A multi-tenant retail platform for an apparel franchise: head office, stores, tills,
   warehouse, payroll, an online shop, staff and customer apps, and an AI assistant layer
-  built on top.
+  built on top. Built and run entirely with AI agents.
 
 ### How I work
 
-Correct numbers before clever features. Constraints in the database, not just in the code.
-Small releases, every one tested end to end before it ships.
+The business decides, the agents build, the checks prove it. Correct numbers before clever
+features. Small releases, every one tested end to end before it ships.
 
 ### Contact
 

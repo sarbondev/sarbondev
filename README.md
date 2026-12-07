@@ -15,11 +15,6 @@ employee's hand.
   warehouse, payroll, an online shop, staff and customer apps, and an AI assistant layer
   built on top.
 
-### Stack
-
-TypeScript · NestJS · Next.js · React · React Native (Expo) · PostgreSQL · Prisma · Redis ·
-BullMQ · Docker · Linux · Nginx · GitHub Actions
-
 ### How I work
 
 Correct numbers before clever features. Constraints in the database, not just in the code.
